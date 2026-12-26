@@ -11,7 +11,6 @@ Togepi - 557
 Marill - 555
 Ledyba - 544
 Shuckle - 539
-Aerodactyl - 501
 Rhyhorn - 487
 Sandshrew - 457
 Kabuto - 453
@@ -35,7 +34,6 @@ Sudowoodo - 362
 Pikachu - 359
 Nidorino - 359
 Minun - 352
-Ponyta - 351
 Rattata - 341
 Mankey - 338
 Magmar - 337
@@ -45,7 +43,6 @@ Dunsparce - 314
 Gligar - 313
 Magikarp - 310
 Swinub - 310
-Teddiursa - 309
 Elekid - 308
 Houndour - 304
 HootHoot - 301
@@ -73,7 +70,6 @@ Paras - 262
 Chinchou - 259
 Pichu - 255
 Togetic - 252
-Stantler - 251
 Weedle - 251
 Vulpix - 248
 Horsea - 243
@@ -184,6 +180,7 @@ Spinda - 52
 DarkMagikarp - 51
 ShinyHitmonchan - 51
 ShinyMarill - 50
+Aerodactyl - 49
 GoldenPichu - 48
 DarkMagby - 47
 ShinyMudkip - 47
@@ -199,6 +196,7 @@ ShinyPikachu - 41
 GoldenTreecko - 41
 ShinyMareep - 40
 GoldenTotodile - 40
+Ponyta (Galar) - 40
 GoldenCaterpie - 38
 GoldenSneasel - 38
 DarkSudowoodo - 38
@@ -208,6 +206,7 @@ DarkFarfetchd - 37
 DarkMankey - 37
 Larvitar - 37
 DarkQwilfish - 36
+Ponyta - 36
 Whismur - 35
 Arcanine - 35
 DarkArcanine - 35
@@ -219,6 +218,7 @@ GoldenCubone - 33
 DarkHitmonchan - 33
 ShinyGrowlithe - 32
 Blaziken - 32
+Teddiursa - 32
 DarkSwinub - 31
 ShinyCaterpie - 31
 Tropius - 31
@@ -246,6 +246,7 @@ GoldenWailmer - 25
 ShinyCyndaquil - 25
 ShinyPlusle - 25
 ShinyKabuto - 25
+Stantler - 25
 DarkMudkip - 24
 Electrike - 24
 Kadabra - 24
@@ -2726,7 +2727,6 @@ Pinsir - 447
 Scyther - 447
 Pineco - 433
 Ekans - 427
-Kangaskhan - 418
 Snubbull - 409
 Wobbuffet - 403
 Diglett - 398
@@ -2749,7 +2749,6 @@ Girafarig - 334
 Gligar - 329
 Heracross - 326
 Minun - 325
-Ponyta - 320
 Phanpy - 319
 Lapras - 319
 Wooper - 316
@@ -2758,7 +2757,6 @@ Houndour - 311
 Jigglypuff - 304
 Nidorina - 301
 Shellder - 298
-Teddiursa - 296
 Smeargle - 294
 Pikachu - 293
 Hoppip - 293
@@ -2776,7 +2774,6 @@ GoldenPsyduck - 268
 Nosepass - 259
 Cleffa - 258
 Zubat - 249
-Stantler - 247
 Remoraid - 247
 Chinchou - 245
 Gastly - 243
@@ -2835,6 +2832,7 @@ Golbat - 141
 Omanyte - 139
 Numel - 139
 Koffing - 136
+Kangaskhan - 132
 Oddish - 130
 Aron - 130
 Machop - 129
@@ -2854,7 +2852,6 @@ Larvitar - 104
 GoldenKrabby - 103
 Eevee - 101
 Gloom - 99
-Aerodactyl - 98
 Blissey - 98
 Fearow - 96
 Doduo - 95
@@ -2917,9 +2914,11 @@ GoldenMachop - 36
 Torkoal - 36
 GoldenSwinub - 36
 ShinyZubat - 36
+Ponyta (Galar) - 36
 DarkSudowoodo - 35
 DarkDiglett - 35
 ShinySkitty - 35
+Teddiursa - 35
 ShinyMareep - 33
 GoldenTorchic - 32
 DarkMankey - 32
@@ -2934,6 +2933,7 @@ DarkMagikarp - 29
 GoldenElectrike - 29
 ShinyLapras - 29
 Sandslash - 29
+Stantler - 29
 Seviper - 28
 DarkSwinub - 28
 ShinyDragonite - 28
@@ -2947,6 +2947,7 @@ DarkFarfetchd - 26
 GoldenRalts - 26
 Roselia - 26
 DarkLarvitar - 26
+Ponyta - 26
 DarkSwablu - 25
 Crawdaunt - 25
 Tyranitar - 25
@@ -3004,6 +3005,7 @@ ShinyMawile - 17
 ShinyExeggutor - 17
 ShinyHaunter - 17
 ShinyAron - 17
+Aerodactyl - 17
 ShinyTogepi - 16
 ShinyManectric - 16
 ShinySneasel - 16
@@ -5433,7 +5435,6 @@ UnownB - 957
 Porygon - 950
 UnownV - 905
 UnownY - 847
-Kangaskhan - 820
 UnownI - 809
 Mewtwo - 785
 UnownZ - 681
@@ -5463,6 +5464,7 @@ Baltoy - 100
 GoldenMagnemite - 97
 Regirock - 93
 UnownA - 86
+Kangaskhan - 86
 DarkVoltorb - 75
 Lunatone - 75
 GoldenMewtwo - 63
@@ -5577,6 +5579,7 @@ GoldenRayquaza - 1
 Metang - 1
 Raikou - 1
 ShinyDhelmise - 1
+Ponyta - 1
 Charmander - 0
 Squirtle - 0
 Miltank - 0
@@ -5600,7 +5603,6 @@ Dunsparce - 0
 Gligar - 0
 Heracross - 0
 Minun - 0
-Ponyta - 0
 Phanpy - 0
 Poliwag - 0
 Houndour - 0
@@ -7561,6 +7563,7 @@ Phione - 0
 Pidove - 0
 Pignite - 0
 Piplup - 0
+Ponyta (Galar) - 0
 Popplio - 0
 Primarina - 0
 Prinplup - 0
@@ -8158,14 +8161,12 @@ ShinySwablu - 341
 DarkMagikarp - 339
 Togepi - 338
 Marill - 332
-Ponyta - 331
 UnownZ - 329
 Onix - 327
 Plusle - 325
 Eevee - 323
 ShinyTogepi - 323
 Misdreavus - 320
-Stantler - 318
 Phanpy - 314
 Meditite - 312
 DarkSwinub - 312
@@ -8184,7 +8185,6 @@ Shellder - 294
 DarkVoltorb - 293
 Pinsir - 289
 DarkAipom - 284
-Teddiursa - 283
 Ledyba - 282
 Nosepass - 281
 ShinyPorygon - 277
@@ -8310,7 +8310,6 @@ ShinyCaterpie - 158
 Tangela - 157
 DarkTreecko - 156
 DarkSnorlax - 155
-Aerodactyl - 154
 Mareep - 153
 Igglybuff - 153
 Golbat - 153
@@ -8348,6 +8347,7 @@ Relicanth - 93
 Sableye - 91
 Zangoose - 86
 ShinyScyther - 85
+Stantler - 77
 Seviper - 74
 Chimecho - 72
 Spinda - 71
@@ -8362,13 +8362,16 @@ GoldenWeedle - 58
 Doduo - 56
 ShinyTorkoal - 56
 GoldenLotad - 52
+Teddiursa - 52
 GoldenYanma - 51
 Ditto - 50
 GoldenPoliwag - 50
 GoldenDratini - 48
 GoldenPsyduck - 46
 Zapdos - 40
+Ponyta (Galar) - 40
 GoldenRalts - 39
+Ponyta - 38
 GoldenEevee - 37
 GoldenTyrogue - 37
 GoldenVulpix - 36
@@ -8391,6 +8394,7 @@ GoldenBulbasaur - 26
 GoldenMurkrow - 26
 GoldenSunkern - 26
 ShinyEevee - 26
+Aerodactyl - 26
 GoldenMachop - 25
 GoldenCaterpie - 22
 ShinyEkans - 22
@@ -8410,7 +8414,6 @@ GoldenVulpix (Alola) - 15
 Pidgeot - 15
 Kadabra - 15
 Mudkip - 14
-Kangaskhan - 13
 GoldenBagon - 13
 Luvdisc - 12
 DarkTeddiursa - 12
@@ -8441,6 +8444,7 @@ DarkAron - 6
 ShinyTentacool - 6
 Ninjask - 6
 GoldenBeldum - 6
+Kangaskhan - 6
 Porygon-Z - 5
 GoldenZapdos - 5
 ShinyAbsol - 5

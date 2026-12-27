@@ -1,14 +1,14 @@
 {
   "meta": {
     "source": "(manual level 4 rarity dump)",
-    "generatedAt": 1798252367027,
+    "generatedAt": 1798364854647,
     "lastUpdatedText": null,
-    "count": 2709,
+    "count": 2714,
     "warnings": 0
   },
   "data": {
     "Charmander": {
-      "rank": 320,
+      "rank": 325,
       "male": 614355,
       "female": 75694,
       "genderless": 0,
@@ -16,7 +16,7 @@
       "total": 690356
     },
     "Bulbasaur": {
-      "rank": 319,
+      "rank": 324,
       "male": 321542,
       "female": 28343,
       "genderless": 2,
@@ -24,7 +24,7 @@
       "total": 350405
     },
     "Squirtle": {
-      "rank": 318,
+      "rank": 323,
       "male": 263755,
       "female": 45783,
       "genderless": 0,
@@ -32,7 +32,7 @@
       "total": 309705
     },
     "Tyrogue": {
-      "rank": 301,
+      "rank": 306,
       "male": 973,
       "female": 0,
       "genderless": 2,
@@ -40,7 +40,7 @@
       "total": 1354
     },
     "Eevee": {
-      "rank": 300,
+      "rank": 305,
       "male": 918,
       "female": 101,
       "genderless": 0,
@@ -48,7 +48,7 @@
       "total": 1342
     },
     "Omanyte": {
-      "rank": 306,
+      "rank": 311,
       "male": 905,
       "female": 139,
       "genderless": 0,
@@ -56,7 +56,7 @@
       "total": 1420
     },
     "Tauros": {
-      "rank": 264,
+      "rank": 266,
       "male": 864,
       "female": 0,
       "genderless": 1,
@@ -72,7 +72,7 @@
       "total": 624
     },
     "Togepi": {
-      "rank": 282,
+      "rank": 286,
       "male": 557,
       "female": 164,
       "genderless": 1,
@@ -80,7 +80,7 @@
       "total": 1060
     },
     "Marill": {
-      "rank": 307,
+      "rank": 312,
       "male": 555,
       "female": 610,
       "genderless": 2,
@@ -88,7 +88,7 @@
       "total": 1499
     },
     "Ledyba": {
-      "rank": 305,
+      "rank": 310,
       "male": 544,
       "female": 587,
       "genderless": 3,
@@ -96,15 +96,23 @@
       "total": 1416
     },
     "Shuckle": {
-      "rank": 286,
+      "rank": 290,
       "male": 539,
       "female": 70,
       "genderless": 0,
       "ungendered": 467,
       "total": 1076
     },
+    "Aerodactyl": {
+      "rank": 242,
+      "male": 501,
+      "female": 98,
+      "genderless": 0,
+      "ungendered": 154,
+      "total": 753
+    },
     "Rhyhorn": {
-      "rank": 308,
+      "rank": 313,
       "male": 487,
       "female": 621,
       "genderless": 0,
@@ -112,7 +120,7 @@
       "total": 1536
     },
     "Sandshrew": {
-      "rank": 290,
+      "rank": 294,
       "male": 457,
       "female": 382,
       "genderless": 1,
@@ -128,7 +136,7 @@
       "total": 712
     },
     "Pineco": {
-      "rank": 296,
+      "rank": 300,
       "male": 445,
       "female": 433,
       "genderless": 1,
@@ -136,7 +144,7 @@
       "total": 1229
     },
     "Electabuzz": {
-      "rank": 261,
+      "rank": 263,
       "male": 442,
       "female": 150,
       "genderless": 0,
@@ -144,7 +152,7 @@
       "total": 852
     },
     "Magby": {
-      "rank": 249,
+      "rank": 250,
       "male": 442,
       "female": 156,
       "genderless": 0,
@@ -152,7 +160,7 @@
       "total": 784
     },
     "Pinsir": {
-      "rank": 291,
+      "rank": 295,
       "male": 436,
       "female": 447,
       "genderless": 2,
@@ -168,7 +176,7 @@
       "total": 639
     },
     "Onix": {
-      "rank": 295,
+      "rank": 299,
       "male": 425,
       "female": 473,
       "genderless": 0,
@@ -176,7 +184,7 @@
       "total": 1225
     },
     "Scyther": {
-      "rank": 289,
+      "rank": 293,
       "male": 421,
       "female": 447,
       "genderless": 0,
@@ -184,7 +192,7 @@
       "total": 1121
     },
     "Growlithe": {
-      "rank": 246,
+      "rank": 247,
       "male": 414,
       "female": 141,
       "genderless": 0,
@@ -192,7 +200,7 @@
       "total": 775
     },
     "Aipom": {
-      "rank": 278,
+      "rank": 281,
       "male": 410,
       "female": 397,
       "genderless": 2,
@@ -200,7 +208,7 @@
       "total": 989
     },
     "Wobbuffet": {
-      "rank": 293,
+      "rank": 297,
       "male": 404,
       "female": 403,
       "genderless": 0,
@@ -208,7 +216,7 @@
       "total": 1197
     },
     "Swablu": {
-      "rank": 288,
+      "rank": 292,
       "male": 401,
       "female": 362,
       "genderless": 0,
@@ -216,7 +224,7 @@
       "total": 1109
     },
     "Yanma": {
-      "rank": 292,
+      "rank": 296,
       "male": 400,
       "female": 478,
       "genderless": 0,
@@ -224,7 +232,7 @@
       "total": 1188
     },
     "Slugma": {
-      "rank": 284,
+      "rank": 288,
       "male": 394,
       "female": 380,
       "genderless": 0,
@@ -232,7 +240,7 @@
       "total": 1073
     },
     "Misdreavus": {
-      "rank": 287,
+      "rank": 291,
       "male": 387,
       "female": 370,
       "genderless": 2,
@@ -240,7 +248,7 @@
       "total": 1079
     },
     "Ekans": {
-      "rank": 285,
+      "rank": 289,
       "male": 386,
       "female": 427,
       "genderless": 2,
@@ -248,7 +256,7 @@
       "total": 1075
     },
     "Sneasel": {
-      "rank": 279,
+      "rank": 283,
       "male": 382,
       "female": 369,
       "genderless": 0,
@@ -256,7 +264,7 @@
       "total": 1007
     },
     "Sudowoodo": {
-      "rank": 283,
+      "rank": 287,
       "male": 362,
       "female": 394,
       "genderless": 1,
@@ -264,7 +272,7 @@
       "total": 1067
     },
     "Pikachu": {
-      "rank": 252,
+      "rank": 253,
       "male": 359,
       "female": 293,
       "genderless": 0,
@@ -280,15 +288,23 @@
       "total": 495
     },
     "Minun": {
-      "rank": 277,
+      "rank": 280,
       "male": 352,
       "female": 325,
       "genderless": 0,
       "ungendered": 310,
       "total": 987
     },
+    "Ponyta": {
+      "rank": 282,
+      "male": 351,
+      "female": 320,
+      "genderless": 0,
+      "ungendered": 331,
+      "total": 1002
+    },
     "Rattata": {
-      "rank": 276,
+      "rank": 279,
       "male": 341,
       "female": 361,
       "genderless": 0,
@@ -296,7 +312,7 @@
       "total": 974
     },
     "Mankey": {
-      "rank": 274,
+      "rank": 277,
       "male": 338,
       "female": 363,
       "genderless": 0,
@@ -312,7 +328,7 @@
       "total": 651
     },
     "Phanpy": {
-      "rank": 275,
+      "rank": 278,
       "male": 331,
       "female": 319,
       "genderless": 0,
@@ -320,7 +336,7 @@
       "total": 964
     },
     "Poliwag": {
-      "rank": 271,
+      "rank": 274,
       "male": 327,
       "female": 315,
       "genderless": 0,
@@ -328,7 +344,7 @@
       "total": 909
     },
     "Dunsparce": {
-      "rank": 272,
+      "rank": 275,
       "male": 314,
       "female": 334,
       "genderless": 0,
@@ -336,7 +352,7 @@
       "total": 912
     },
     "Gligar": {
-      "rank": 269,
+      "rank": 272,
       "male": 313,
       "female": 329,
       "genderless": 0,
@@ -344,7 +360,7 @@
       "total": 901
     },
     "Magikarp": {
-      "rank": 270,
+      "rank": 273,
       "male": 310,
       "female": 372,
       "genderless": 3,
@@ -352,12 +368,20 @@
       "total": 903
     },
     "Swinub": {
-      "rank": 269,
+      "rank": 272,
       "male": 310,
       "female": 338,
       "genderless": 0,
       "ungendered": 253,
       "total": 901
+    },
+    "Teddiursa": {
+      "rank": 271,
+      "male": 309,
+      "female": 296,
+      "genderless": 2,
+      "ungendered": 283,
+      "total": 890
     },
     "Elekid": {
       "rank": 198,
@@ -368,7 +392,7 @@
       "total": 561
     },
     "Houndour": {
-      "rank": 257,
+      "rank": 259,
       "male": 304,
       "female": 311,
       "genderless": 0,
@@ -376,7 +400,7 @@
       "total": 834
     },
     "HootHoot": {
-      "rank": 262,
+      "rank": 264,
       "male": 301,
       "female": 372,
       "genderless": 2,
@@ -384,7 +408,7 @@
       "total": 866
     },
     "Wooper": {
-      "rank": 268,
+      "rank": 270,
       "male": 296,
       "female": 316,
       "genderless": 2,
@@ -392,7 +416,7 @@
       "total": 884
     },
     "Lapras": {
-      "rank": 259,
+      "rank": 261,
       "male": 295,
       "female": 319,
       "genderless": 1,
@@ -400,7 +424,7 @@
       "total": 838
     },
     "Shellder": {
-      "rank": 266,
+      "rank": 268,
       "male": 290,
       "female": 298,
       "genderless": 0,
@@ -416,7 +440,7 @@
       "total": 640
     },
     "Girafarig": {
-      "rank": 267,
+      "rank": 269,
       "male": 288,
       "female": 334,
       "genderless": 1,
@@ -424,7 +448,7 @@
       "total": 883
     },
     "Diglett": {
-      "rank": 263,
+      "rank": 265,
       "male": 288,
       "female": 398,
       "genderless": 1,
@@ -432,7 +456,7 @@
       "total": 867
     },
     "Grimer": {
-      "rank": 254,
+      "rank": 255,
       "male": 288,
       "female": 288,
       "genderless": 0,
@@ -448,7 +472,7 @@
       "total": 625
     },
     "Heracross": {
-      "rank": 253,
+      "rank": 254,
       "male": 283,
       "female": 326,
       "genderless": 0,
@@ -464,7 +488,7 @@
       "total": 414
     },
     "Zubat": {
-      "rank": 244,
+      "rank": 245,
       "male": 280,
       "female": 249,
       "genderless": 2,
@@ -480,7 +504,7 @@
       "total": 649
     },
     "Hoppip": {
-      "rank": 258,
+      "rank": 260,
       "male": 278,
       "female": 293,
       "genderless": 1,
@@ -488,7 +512,7 @@
       "total": 836
     },
     "Qwilfish": {
-      "rank": 255,
+      "rank": 257,
       "male": 278,
       "female": 289,
       "genderless": 0,
@@ -496,7 +520,7 @@
       "total": 831
     },
     "Smeargle": {
-      "rank": 265,
+      "rank": 267,
       "male": 276,
       "female": 294,
       "genderless": 0,
@@ -504,7 +528,7 @@
       "total": 879
     },
     "Cubone": {
-      "rank": 242,
+      "rank": 243,
       "male": 275,
       "female": 284,
       "genderless": 0,
@@ -512,7 +536,7 @@
       "total": 757
     },
     "Nosepass": {
-      "rank": 251,
+      "rank": 252,
       "male": 268,
       "female": 259,
       "genderless": 0,
@@ -520,7 +544,7 @@
       "total": 808
     },
     "Delibird": {
-      "rank": 247,
+      "rank": 248,
       "male": 266,
       "female": 289,
       "genderless": 1,
@@ -536,7 +560,7 @@
       "total": 496
     },
     "Plusle": {
-      "rank": 254,
+      "rank": 255,
       "male": 262,
       "female": 229,
       "genderless": 0,
@@ -575,8 +599,16 @@
       "ungendered": 188,
       "total": 513
     },
+    "Stantler": {
+      "rank": 256,
+      "male": 251,
+      "female": 247,
+      "genderless": 1,
+      "ungendered": 318,
+      "total": 817
+    },
     "Weedle": {
-      "rank": 242,
+      "rank": 243,
       "male": 251,
       "female": 278,
       "genderless": 1,
@@ -584,7 +616,7 @@
       "total": 757
     },
     "Vulpix": {
-      "rank": 297,
+      "rank": 302,
       "male": 248,
       "female": 727,
       "genderless": 0,
@@ -616,7 +648,7 @@
       "total": 343
     },
     "MrMime": {
-      "rank": 248,
+      "rank": 249,
       "male": 239,
       "female": 275,
       "genderless": 0,
@@ -640,7 +672,7 @@
       "total": 636
     },
     "Natu": {
-      "rank": 243,
+      "rank": 244,
       "male": 233,
       "female": 288,
       "genderless": 1,
@@ -1455,7 +1487,7 @@
       "ungendered": 374,
       "total": 471
     },
-    "Aerodactyl": {
+    "GoldenAerodactyl": {
       "rank": 75,
       "male": 49,
       "female": 17,
@@ -1583,7 +1615,7 @@
       "ungendered": 0,
       "total": 49
     },
-    "Ponyta (Galar)": {
+    "GoldenPonyta (Galar)": {
       "rank": 87,
       "male": 40,
       "female": 36,
@@ -1663,7 +1695,7 @@
       "ungendered": 264,
       "total": 322
     },
-    "Ponyta": {
+    "GoldenPonyta": {
       "rank": 79,
       "male": 36,
       "female": 26,
@@ -1759,13 +1791,13 @@
       "ungendered": 0,
       "total": 36
     },
-    "Teddiursa": {
+    "GoldenTeddiursa": {
       "rank": 89,
       "male": 32,
       "female": 35,
-      "genderless": 2,
+      "genderless": 0,
       "ungendered": 52,
-      "total": 121
+      "total": 119
     },
     "DarkSwinub": {
       "rank": 158,
@@ -1983,13 +2015,13 @@
       "ungendered": 0,
       "total": 25
     },
-    "Stantler": {
+    "GoldenStantler": {
       "rank": 94,
       "male": 25,
       "female": 29,
-      "genderless": 1,
+      "genderless": 0,
       "ungendered": 77,
-      "total": 132
+      "total": 131
     },
     "DarkMudkip": {
       "rank": 109,
@@ -8096,7 +8128,7 @@
       "total": 1
     },
     "UnownW": {
-      "rank": 317,
+      "rank": 322,
       "male": 0,
       "female": 0,
       "genderless": 1935,
@@ -8104,7 +8136,7 @@
       "total": 2720
     },
     "UnownS": {
-      "rank": 316,
+      "rank": 321,
       "male": 0,
       "female": 0,
       "genderless": 1788,
@@ -8112,7 +8144,7 @@
       "total": 2494
     },
     "UnownP": {
-      "rank": 315,
+      "rank": 320,
       "male": 0,
       "female": 0,
       "genderless": 1651,
@@ -8120,7 +8152,7 @@
       "total": 2265
     },
     "UnownD": {
-      "rank": 314,
+      "rank": 319,
       "male": 0,
       "female": 0,
       "genderless": 1544,
@@ -8128,7 +8160,7 @@
       "total": 2119
     },
     "UnownQ": {
-      "rank": 313,
+      "rank": 318,
       "male": 0,
       "female": 0,
       "genderless": 1453,
@@ -8136,7 +8168,7 @@
       "total": 2065
     },
     "UnownR": {
-      "rank": 312,
+      "rank": 317,
       "male": 0,
       "female": 0,
       "genderless": 1339,
@@ -8144,7 +8176,7 @@
       "total": 1915
     },
     "UnownF": {
-      "rank": 311,
+      "rank": 316,
       "male": 0,
       "female": 0,
       "genderless": 1280,
@@ -8152,7 +8184,7 @@
       "total": 1829
     },
     "UnownU": {
-      "rank": 310,
+      "rank": 315,
       "male": 0,
       "female": 0,
       "genderless": 1168,
@@ -8160,7 +8192,7 @@
       "total": 1675
     },
     "Ditto": {
-      "rank": 309,
+      "rank": 314,
       "male": 0,
       "female": 0,
       "genderless": 1592,
@@ -8168,7 +8200,7 @@
       "total": 1642
     },
     "UnownL": {
-      "rank": 304,
+      "rank": 309,
       "male": 0,
       "female": 0,
       "genderless": 970,
@@ -8176,7 +8208,7 @@
       "total": 1391
     },
     "UnownV": {
-      "rank": 303,
+      "rank": 308,
       "male": 0,
       "female": 0,
       "genderless": 905,
@@ -8184,7 +8216,7 @@
       "total": 1357
     },
     "UnownB": {
-      "rank": 302,
+      "rank": 307,
       "male": 0,
       "female": 0,
       "genderless": 957,
@@ -8192,7 +8224,7 @@
       "total": 1355
     },
     "Porygon": {
-      "rank": 299,
+      "rank": 304,
       "male": 0,
       "female": 0,
       "genderless": 950,
@@ -8200,7 +8232,7 @@
       "total": 1318
     },
     "UnownY": {
-      "rank": 298,
+      "rank": 303,
       "male": 0,
       "female": 0,
       "genderless": 847,
@@ -8208,15 +8240,15 @@
       "total": 1301
     },
     "Kangaskhan": {
-      "rank": 125,
+      "rank": 301,
       "male": 0,
-      "female": 132,
-      "genderless": 86,
-      "ungendered": 6,
-      "total": 224
+      "female": 418,
+      "genderless": 820,
+      "ungendered": 13,
+      "total": 1251
     },
     "UnownI": {
-      "rank": 294,
+      "rank": 298,
       "male": 0,
       "female": 0,
       "genderless": 809,
@@ -8224,7 +8256,7 @@
       "total": 1204
     },
     "UnownK": {
-      "rank": 281,
+      "rank": 285,
       "male": 0,
       "female": 0,
       "genderless": 666,
@@ -8232,7 +8264,7 @@
       "total": 1024
     },
     "UnownZ": {
-      "rank": 280,
+      "rank": 284,
       "male": 0,
       "female": 0,
       "genderless": 681,
@@ -8240,7 +8272,7 @@
       "total": 1010
     },
     "Voltorb": {
-      "rank": 273,
+      "rank": 276,
       "male": 0,
       "female": 2,
       "genderless": 654,
@@ -8248,7 +8280,7 @@
       "total": 920
     },
     "Miltank": {
-      "rank": 263,
+      "rank": 265,
       "male": 0,
       "female": 859,
       "genderless": 0,
@@ -8256,7 +8288,7 @@
       "total": 867
     },
     "Chansey": {
-      "rank": 260,
+      "rank": 262,
       "male": 0,
       "female": 846,
       "genderless": 1,
@@ -8264,7 +8296,7 @@
       "total": 847
     },
     "NidoranF": {
-      "rank": 256,
+      "rank": 258,
       "male": 0,
       "female": 613,
       "genderless": 0,
@@ -8272,7 +8304,7 @@
       "total": 833
     },
     "Mewtwo": {
-      "rank": 250,
+      "rank": 251,
       "male": 0,
       "female": 0,
       "genderless": 785,
@@ -8280,7 +8312,7 @@
       "total": 802
     },
     "Smoochum": {
-      "rank": 245,
+      "rank": 246,
       "male": 0,
       "female": 530,
       "genderless": 0,
@@ -14886,6 +14918,14 @@
       "genderless": 0,
       "ungendered": 0,
       "total": 0
+    },
+    "GoldenKangaskhan": {
+      "rank": 125,
+      "male": 0,
+      "female": 132,
+      "genderless": 86,
+      "ungendered": 6,
+      "total": 224
     },
     "GoldenKingdra": {
       "rank": 1,
